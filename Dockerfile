@@ -8,10 +8,11 @@ WORKDIR /app
 COPY requirements.txt .
 RUN pip install --no-cache-dir -r requirements.txt
 
-# Copy the app, the saved model, the dashboard page, and the monitoring results
+# Copy the app, its pages, its theme, the saved model, and the monitoring results
 COPY app.py .
+COPY views/ views/
+COPY .streamlit/ .streamlit/
 COPY model/ model/
-COPY pages/ pages/
 COPY monitoring/ monitoring/
 
 # Streamlit's default port

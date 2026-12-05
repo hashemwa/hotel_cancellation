@@ -14,8 +14,10 @@ The data is the Hotel Booking Demand dataset (119,390 bookings, July 2015 to Aug
 | eda.ipynb | Tables and charts that explore the data |
 | modeling.ipynb | Trains three models, tracks them in MLflow, registers the best one, and exports it |
 | monitoring.ipynb | Replays the 2017 bookings month by month and saves the monthly scores |
-| app.py | The Streamlit app |
-| pages/Monitoring.py | The monitoring dashboard, shown as a second page of the app |
+| app.py | Starts the Streamlit app and sets up its two pages |
+| views/predict.py | The Predict page, where staff enter a booking and get the chance of cancellation |
+| views/monitoring.py | The Monitoring page, the model monitoring dashboard |
+| .streamlit/config.toml | The colors and style of the app |
 | model/hotel_cancellation.joblib | The exported model that the app loads |
 | monitoring/ | The monthly scores that the dashboard reads |
 | Dockerfile, requirements.txt | Build the app as a Docker image |
@@ -68,7 +70,7 @@ Open http://localhost:8501 in your browser. Press Ctrl+C in the terminal to stop
 
 ## Monitoring dashboard
 
-The dashboard is the second page of the app. Open the menu at the top left of the app and click Monitoring, or go to http://localhost:8501/Monitoring.
+The dashboard is the second page of the app. Click Monitoring in the bar at the top of the app, or go to http://localhost:8501/Monitoring.
 
 It shows the model's scores for each month of 2017 and whether the bookings changed compared with the training data. To update it, run monitoring.ipynb again.
 
