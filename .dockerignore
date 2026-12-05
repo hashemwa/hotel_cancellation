@@ -1,0 +1,11 @@
+# Files the image does not need
+.git
+data
+reports
+scripts
+mlruns
+mlflow.db
+hotels.csv
+*.ipynb
+*.pdf
+.DS_Store
