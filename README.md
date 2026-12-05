@@ -77,4 +77,6 @@ The first build takes a few minutes.
 
 ## Deployed app
 
-Link: to be added
+https://hotel-cancellation-rswx.onrender.com
+
+The app is hosted on Render's free plan, so it goes to sleep when nobody uses it. The first visit after a break can take about a minute to load.
