@@ -1,0 +1,38 @@
+artifact_path: /Users/wahidhashem/Desktop/STT 890 MLOps/Project/mlruns/1/models/m-de82f08a8a8047cfb10fed6425e5c75b/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.skops
+    predict_fn: predict
+    python_version: 3.14.8
+  sklearn:
+    code: null
+    pickled_model: model.skops
+    serialization_format: skops
+    sklearn_version: 1.9.1
+    skops_trusted_types: null
+is_signature_from_type_hint: false
+mlflow_version: 3.18.0
+model_id: m-de82f08a8a8047cfb10fed6425e5c75b
+model_size_bytes: 98100
+model_uuid: m-de82f08a8a8047cfb10fed6425e5c75b
+prompts: null
+run_id: bcf9dd7cc1cf436d90ee50eccce6e199
+saved_input_example_info:
+  artifact_path: input_example.json
+  pandas_orient: split
+  serving_input_path: serving_input_example.json
+  type: dataframe
+signature:
+  inputs: '[{"type": "long", "name": "lead_time", "required": true}, {"type": "long",
+    "name": "is_repeated_guest", "required": true}, {"type": "long", "name": "previous_cancellations",
+    "required": true}, {"type": "long", "name": "total_of_special_requests", "required":
+    true}, {"type": "string", "name": "deposit_type", "required": true}, {"type":
+    "string", "name": "market_segment", "required": true}]'
+  outputs: '[{"type": "long", "required": true}]'
+  params: null
+type_hint_from_example: false
+utc_time_created: '2026-12-05 21:42:29.506031'
